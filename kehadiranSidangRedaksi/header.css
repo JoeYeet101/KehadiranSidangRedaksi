@@ -1,0 +1,59 @@
+.banner{
+    background-color: #181716; 
+}
+
+*{
+    color: #EFEFEF;
+    margin: 0%;
+    padding: 0%;
+} 
+
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0c0c0b; 
+    position: sticky;
+    top:0%;
+}
+  
+li{
+    display: inline;
+    float: left;
+}
+
+li a{
+    font-size: 17px;
+    font-family: "Lucida Console", "Courier New", monospace;
+    display: block;
+    color: #EFEFEF;
+    text-align: center;
+    text-decoration: none;
+    padding: 15px 20px; 
+}
+
+li a:hover:not(.active){
+    cursor: pointer;
+    background-color: #5E5450;
+}
+
+.active{
+    background-color: #EB5435;
+    color: #181716;
+}
+
+h4{
+    font-size: 40px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    margin: 0%;
+    color: #EFEFEF;
+}
+
+h5{ 
+    font-size: 20px;
+    padding-bottom: 20px;
+    margin: 0%;
+    color: #EFEFEF;
+}

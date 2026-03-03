@@ -1,0 +1,70 @@
+
+        Nombor Kad Pengenalan : <br>
+        <input type="number" name="nokp"><br>
+        Tingkatan : <br>
+        <input type="number" name="tingkatan"><br>
+        Kelas : <br>
+        <input type="text" name="kelas"><br>
+        E-mail : <br>
+        <input type="email" name="email"><br>
+        Bidang : <br>
+        <input type="text" name="bidang"><br>
+
+<?php
+
+    if($_SERVER["REQUEST_METHOD"] == "POST"){
+        if(empty($nama)){
+            echo "Sila masukkan nama penuh anda seperti dalam Kad Penganalan.";
+        }
+        elseif(empty($nokp)){
+            echo "Sila masukkan nombor Kad Pengenalan anda.";
+        }
+        elseif(empty($tingkatan)){
+            echo "Sila masukkan tingkatan anda.";
+        }
+        elseif(empty($kelas)){
+            echo "Sila masukkan tingkatan anda.";
+        }
+        elseif(empty($email)){
+            echo "Sila masukkan e-mail anda.";
+        }
+        elseif(empty($bidang)){
+            echo "Sila masukkan bidang anda. (Fotografi/Reka Bentuk Grafik)";
+        }
+        elseif(empty($kataLaluan)){
+            echo "Sila masukkan kata laluan anda.";
+        }
+        else{
+            $sql = "INSERT INTO ahli (nokp, nama, bidang, email, tingkatan, namaKelas, kataLaluan)
+                    VALUES ('$nama', '$nokp', '$tingkatan', '$kelas', '$email', '$bidang', '$kataLaluan')";
+            mysqli_query($conn, $sql);
+            echo "Anda berjaya mendaftar! :D";
+        }
+    }
+
+    mysqli_close($conn);
+?>
+
+
+else{
+            $sql = "INSERT INTO ahli (nama, kataLaluan)
+                    VALUES ('$nama', '$kataLaluan')";
+            mysqli_query($conn, $sql);
+            echo "Anda berjaya mendaftar! :D";
+        }
+
+     
+        <label> Tingkatan </label>
+        <select name = "idKelas"><br>
+        <option selected disabled values> Sila Pilih Kelas </option>
+            <?php 
+            $arahan_sql_pilih = "SELECT * from kelas";
+            $laksanakan_arahan_pilih = mysqli_query($conn,$arahan_sql_pilih);
+            while($m = mysqli_fetch_array($laksanakan_arahan_pilih)){
+                echo "<option value ='".$m["idKelas"]."'>" 
+                                       .$m["tingkatan"]." "
+                                       .$m["namaKelas"]."
+                </option>";
+            }
+            ?>
+        </select><br>

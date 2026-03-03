@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{ 
+    text-shadow: -5px 5px 3px #000000;
+}
+
+p{ 
+    text-shadow: -5px 5px 3px #000000;
+}
+
+body{
+    background-image: url(plant.jpg) ;
+    background-position: center;
+    background-size: cover;  
+    background-color: #181716;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+body::-webkit-scrollbar{
+    width: 12px; 
+    background-color: #181716;
+}
+
+body::-webkit-scrollbar-thumb{
+    border-radius: 5px;
+    background-color: #808080;
+    visibility: hidden;
+
+}
+
+body:hover::-webkit-scrollbar-thumb{
+    visibility: visible;
+} 
+
+table, th, td{
+    border-collapse: collapse ;
+    padding: 10px;
+}
+
+table{ 
+    background-color: #ffffffae; 
+    box-shadow: 0px 10px 10px 10px #000000;
+    backdrop-filter: blur(5px);
+    margin: 0 auto;
+    margin-top: 20px; 
+    margin-bottom: 70px;
+}
+
+th{  
+    font-family: "Lucida Console", "Courier New", monospace;
+    font-size: large;
+    text-align: center;
+    color: #181716;
+    background-color: #EB5435;
+}
+
+td{
+    font-family: "Lucida Console", "Courier New", monospace;
+    text-align: center;
+    color: #181716; 
+} 
+
+tr:nth-child(even){
+    background-color: #EFEFEF80;
+}
+
+tr:hover{
+    background-color: #ffffffd4;
+} 
+
+#pengesahan{
+    cursor: pointer;
+    background-color: #72b6ff;
+    padding: 5px 10px;
+    color: #181716;
+    border-radius: 5px; 
+    margin: 0 auto; 
+    text-decoration: none;  
+}
+
+#pengesahan:hover{
+    cursor: pointer;
+    outline: 3px solid #181716;
+}
+
+.rekod{ 
+    float: left;
+    width: 69%;
+    margin-left: 1%; 
+}
+
+.QR{ 
+    float: right; 
+    display: block;
+    background-color: #80808050;
+    backdrop-filter: blur(5px);
+    width: 28%;
+    height: 100%;
+    padding: 20px; 
+    margin-top: 50px;
+    margin-bottom: 70px;
+    margin-right: 1%; 
+    border-radius: 15px;
+}

@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+    overflow-y: scroll;
+    background-color: #181716;
+    display: block;
+    background-image: url(plant.jpg) ;
+    background-position: center;
+    background-size: cover;  
+}
+
+body::-webkit-scrollbar{
+    width: 12px; 
+    background-color: #181716;
+}
+
+body::-webkit-scrollbar-thumb{
+    border-radius: 5px;
+    background-color: #808080;
+    visibility: hidden;
+
+}
+
+body:hover::-webkit-scrollbar-thumb{
+    visibility: visible;
+} 
+
+h1{ 
+    text-shadow: -5px 5px 3px #000000;
+}
+
+p{ 
+    text-shadow: -5px 5px 3px #000000;
+}
+
+.settings{
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+table, th, td{
+    border-collapse: collapse ;
+    padding: 10px;
+}
+
+table{ 
+    background-color: #ffffffae; 
+    box-shadow: 0px 10px 10px 10px #000000;
+    backdrop-filter: blur(5px);
+    margin: 0 auto;
+    margin-top: 20px; 
+    margin-bottom: 30px;
+}
+
+th{  
+    font-family: "Lucida Console", "Courier New", monospace;
+    font-size: large;
+    text-align: center;
+    color: #181716;
+    background-color: #EB5435;
+}
+
+td{
+    font-family: "Lucida Console", "Courier New", monospace;
+    text-align: center;
+    color: #181716; 
+} 
+
+tr:nth-child(even){
+    background-color: #EFEFEF80;
+}
+
+tr:hover{
+    background-color: #ffffffd4;
+} 
+
+.tindakan{
+    display: block;
+}
+
+.container {
+    display: block;
+    position: relative;
+    padding: auto;
+    margin: auto;
+    cursor: pointer;
+    height: 30px;
+    width: 30px; 
+}
+
+.container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 30px;
+    width: 30px;
+}
+
+.checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 30px;
+    width: 30px; 
+    border: 2px solid #181716; 
+    border-radius: 5px;
+}
+
+.container:hover input ~ .checkmark {
+    background-color: #72ff79;
+}
+
+.container input:checked ~ .checkmark {
+    background-color: #00c20a;
+}
+
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none; 
+}
+
+.container input:checked ~ .checkmark:after {
+    display: block;
+}
+
+.container .checkmark:after {
+    left: 9px;
+    top: 5px;
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg);
+} 
+
+#simpan{
+    background-color: #ddd7d4; 
+    box-shadow: 0px 10px 10px 10px #000000;
+    float: right;
+    padding: 10px;
+    margin-right: 5%;
+    margin-bottom: 70px;
+    height: 45px;
+    width: 200px;
+    font-size: 25px;
+    text-align: center;
+}
